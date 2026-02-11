@@ -1,7 +1,7 @@
 module PClean
 
 using Distributions
-using LightGraphs
+using Graphs
 using CSV
 using DataFrames: DataFrame
 
